@@ -1,6 +1,5 @@
 **Work Breakdown Structure:**
-file:///F:/DP2/Wk4/newnew.png
-
+![newnew](https://user-images.githubusercontent.com/48543915/66258156-43515f00-e7d4-11e9-8bfa-971b7a5b4fb1.png)
 
 
 
